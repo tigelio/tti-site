@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>TTI APKS - Tigelio</title>
-  <link rel="icon" type="image/png" href="logo.jpg.png">
+  <link rel="icon" type="image/png" href="logo.png">
   <meta name="description" content="Tigelio - Émerson Rocha, fundador da TTI Tigelio Tecnologia e Informação. Baixa GOLDEN SEVEN, NEXUS STORE, DutyWise 2.0 e TTI Jogo Oficial.">
 <meta name="keywords" content="Tigelio, Émerson Rocha, TTI, Tigelio Tecnologia e Informação, TTI APKS, GOLDEN SEVEN, NEXUS STORE, DutyWise, Tigelio Chimoio, Tigelio Moçambique">
 <meta name="author" content="Tigelio - Émerson Rocha">
@@ -15,35 +15,35 @@
   body.dark{--bg:#0a0a0a;--card:#1e1e1e;--text:#fff;--btn:#007bff}
   body{background:var(--bg);color:var(--text);transition:.3s}
   header{padding:10px 20px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ddd}
-  header img{height:55px;object-fit:contain}
+  header img{height:70px;width:70px;object-fit:cover;border-radius:50%;transform:scale(1.3)}
   button{cursor:pointer;border:none;padding:10px 16px;border-radius:20px;background:var(--btn);color:#fff;font-weight:bold}
   .container{max-width:900px;margin:auto;padding:20px}
   .hidden{display:none}
   input{width:100%;padding:12px;margin:8px 0;border-radius:10px;border:1px solid #ccc}
   .banner{text-align:center;margin:10px 0 20px 0}
-  .banner img{width:100%;max-width:120px;border-radius:15px}
+  .banner img{width:100%;max-width:160px;border-radius:50%;object-fit:cover;transform:scale(1.1)}
   .banner p{margin-top:8px;opacity:.7;font-size:14px}
   .abas{display:flex;gap:10px;margin:15px 0}
   .abas button{flex:1;padding:12px;border-radius:12px;opacity:.6;background:#ddd;color:#111}
   .abas button.ativo{opacity:1;background:#007bff;color:#fff}
   .card{background:var(--card);padding:15px;border-radius:15px;margin:12px 0;display:flex;gap:15px;align-items:center}
-  .card img{width:70px;height:70px;border-radius:15px;background:#ddd;object-fit:cover}
+  .card img{width:90px;height:90px;border-radius:50%;background:transparent;object-fit:cover;transform:scale(1.2)}
   .card h3{margin-bottom:4px} .card p{font-size:13px;opacity:.7}
   .vazio{border:2px dashed #aaa;text-align:center;justify-content:center;opacity:.7}
-  @media(max-width:600px){.card{flex-direction:column;text-align:center} header img{height:40px}}
+  @media(max-width:600px){.card{flex-direction:column;text-align:center} header img{height:55px;width:55px}}
 </style>
 </head>
 <body>
 <header>
   <!-- A TUA FOTO VAI APARECER AQUI -->
-  <img src="logo.jpg.png" alt="TTI TIGELIO">
+  <img src="logo.png" alt="TTI TIGELIO">
 <div><button onclick="mudarTema()" id="temaBtn">🌙 Escuro</button> <button onclick="mostrarBio()">👤 Sobre</button> <button onclick="sair()">Sair</button></div>
 </header>
 
 <div class="container">
   <div id="loginBox">
     <div class="banner">
-      <img src="logo.jpg.png" alt="TTI APKS">
+      <img src="logo.png" alt="TTI APKS">
       <p><b>TTI APKS</b> - Tecnologia e Informação<br>Os jogos e trabalhos do Tigelio</p>
     </div>
     <input id="nome" placeholder="Teu nome">
@@ -59,7 +59,7 @@
     </div>
 <div id="secao-jogos">
 <div class="card">
-  <img src="logo.jpg.png" class="app-icon" alt="TTI">
+  <img src="logo.png" class="app-icon" alt="TTI">
   <div style="flex:1">
     <div style="font-weight:700">TTI - Jogo Oficial</div>
     <div style="font-size:13px;color:#5f6368;margin:4px 0">O quiz ao contrário! Aqui o certo é errado e o errado é certo. Consegues acertar sem te confundir?</div>
@@ -68,7 +68,7 @@
   <a href="https://github.com/tigelio/tti-site/releases/download/v1.0/tti.apk" class="download-btn">Baixar</a>
 </div>
  <div class="card">
-  <img src="logo.jpg.png" class="app_icon" alt="GOLDEN SEVEN">
+  <img src="logo.png" class="app_icon" alt="GOLDEN SEVEN">
   <div style="flex:1">
     <div style="font-weight:700">GOLDEN SEVEN</div>
     <div style="font-size:13px;color:#5f6368;margin:4px 0">Achas que sabes de bola? Então prova no 1 VS 1 ou cala a boca! Vem experimentar o meu quiz de ouro sobre futebol.</div>
@@ -83,7 +83,7 @@
     <div id="secao-trabalho" class="hidden">
 
 <div class="card">
-  <img src="logo.jpg.png" class="app_icon" alt="Aplicativo DutyWise">
+  <img src="logo.png" class="app_icon" alt="Aplicativo DutyWise">
   <div style="flex:1">
     <div style="font-weight:700">DutyWise - Calculadora da Alfândega V2.0</div>
     <div style="font-size:13px;color:#5f6368;margin:4px 0">Feito em Moçambique, para quem importa em Moçambique. DutyWise by TTI - Calcula, planeia e importa sem medo.</div>
@@ -95,7 +95,7 @@
       
  <!-- NEXUS AQUI DENTRO -->
 <div class="card">
-  <img src="logo.jpg.png" class="app_icon" alt="Nexus Store">
+  <img src="logo.png" class="app_icon" alt="Nexus Store">
   <div style="flex:1">
     <div style="font-weight:700">Nexus Store</div>
     <div style="font-size:13px;color:#5f6368;margin:4px 0">Loja oficial da TTI - Baixa jogos e apps direto no celular.</div>
