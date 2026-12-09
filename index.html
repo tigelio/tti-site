@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>TTI APKS - Tigelio</title>
   <link rel="icon" type="image/png" href="logo.jpg.png">
+  <meta name="description" content="Tigelio - Émerson Rocha, fundador da TTI Tigelio Tecnologia e Informação. Baixa GOLDEN SEVEN, NEXUS STORE, DutyWise 2.0 e TTI Jogo Oficial.">
+<meta name="keywords" content="Tigelio, Émerson Rocha, TTI, Tigelio Tecnologia e Informação, TTI APKS, GOLDEN SEVEN, NEXUS STORE, DutyWise, Tigelio Chimoio, Tigelio Moçambique">
+<meta name="author" content="Tigelio - Émerson Rocha">
 </head>
 <style>
   *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
@@ -34,7 +37,7 @@
 <header>
   <!-- A TUA FOTO VAI APARECER AQUI -->
   <img src="logo.jpg.png" alt="TTI TIGELIO">
-  <div><button onclick="mudarTema()" id="temaBtn">🌙 Escuro</button> <button onclick="sair()">Sair</button></div>
+<div><button onclick="mudarTema()" id="temaBtn">🌙 Escuro</button> <button onclick="mostrarBio()">👤 Sobre</button> <button onclick="sair()">Sair</button></div>
 </header>
 
 <div class="container">
@@ -105,6 +108,20 @@
 </div>
 </div>
 
+  <div id="bioTigelio" class="hidden" style="background:var(--card);padding:20px;border-radius:15px;margin-top:15px;text-align:left">
+  <h2 style="margin-bottom:10px">Sobre Tigelio</h2>
+  <p style="font-size:14px;line-height:1.6;opacity:.9">
+    <b>Émerson Rocha</b>, conhecido como <b>Tigelio</b>, nasceu em 2010 em Chimoio, Moçambique.
+    É o fundador da <b>TTI - Tigelio Tecnologia e Informação</b>, criada em 2026.
+    <br><br>
+    <b>Tigelio</b> desenvolve aplicações Android, jogos e websites, incluindo
+    <b>GOLDEN SEVEN</b>, <b>TTI - Jogo Oficial</b>, <b>DutyWise 2.0</b> e <b>NEXUS STORE</b>.
+  </p>
+  <div style="display:flex;gap:10px;margin-top:15px;flex-wrap:wrap">
+    <a href="mailto:tigelioff@gmail.com" style="background:#007bff;color:#fff;text-decoration:none;padding:12px 18px;border-radius:20px;font-weight:bold">📧 Email Tigelio</a>
+    <a href="https://wa.me/258840533323" target="_blank" style="background:#25D366;color:#fff;text-decoration:none;padding:12px 18px;border-radius:20px;font-weight:bold">💬 WhatsApp Tigelio</a>
+  </div>
+</div>
     <p style="text-align:center;margin-top:20px;opacity:.6;font-size:13px">TTI APKS © 2026 - Tigelio Tecnologia e Informação</p>
   </div>
 </div>
@@ -117,6 +134,7 @@
   function entrar(){let n=document.getElementById('nome').value;let s=document.getElementById('senha').value;if(!n||!s){alert('Escreve nome e senha');return}localStorage.setItem('tti_user',n);mostrarConteudo(n)}
   function mostrarConteudo(n){document.getElementById('loginBox').classList.add('hidden');document.getElementById('conteudo').classList.remove('hidden');document.getElementById('boasVindas').innerText='Olá, '+n+'! 👋'}
   function sair(){localStorage.removeItem('tti_user');location.reload()}
+  function mostrarBio(){document.getElementById('bioTigelio').classList.toggle('hidden');document.getElementById('bioTigelio').scrollIntoView({behavior:'smooth'})}
 </script>
 </body>
 </html>
