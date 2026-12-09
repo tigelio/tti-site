@@ -1,30 +1,26 @@
 [
   {
-    "nome": "DutyWise 2.0",
-    "desc": "Feito em Moçambique, para quem importa. Calcula, planeia e importa sem medo.",
-    "info": "V2.0 • 14 MB",
-    "apk": "Dutywise2.0.apk",
-    "icon": "logo.jpg.png"
+    "nome": "GOLDEN SEVEN",
+    "desc": "O jogo oficial da TTI. Consegues acertar os 7?",
+    "info": "V1.0 • 8 MB",
+    "apk": "GOLDEN SEVEN.apk",
+    "icone": "logo.jpg.png",
+    "categoria": "jogos"
   },
   {
     "nome": "TTI - Jogo Oficial",
     "desc": "O quiz ao contrário! Aqui o certo é errado.",
     "info": "V1.0 • 6 MB",
     "apk": "tti.apk",
-    "icon": "logo.jpg.png"
+    "icone": "logo.jpg.png",
+    "categoria": "jogos"
   },
-{
-  "nome": "Novo Aplicativo TTI",
-  "desc": "Aplicativo desenvolvido pela TTI.",
-  "info": "Novo • APK • 8 MB",
-  "apk": "NOME-EXATO-DO-ARQUIVO.apk",
-  "icone": "logo.jpg.png"
-},
-{
-  "nome": "DutyWise - Calculadora da Alfândega",
-  "desc": "Saiba quanto vai pagar na alfândega ANTES de encomendar! Sem surpresas, sem multas.",
-  "info": "Novo • APK • 14 MB",
-  "apk": "dutywise.apk",
-  "icone": "logo.jpg.png"
-}
+  {
+    "nome": "DutyWise 2.0",
+    "desc": "Feito em Moçambique, para quem importa. Calcula, planos e importa sem medo.",
+    "info": "V2.0 • 14 MB",
+    "apk": "Dutywise2.0.apk",
+    "icone": "logo.jpg.png",
+    "categoria": "trabalho"
+  }
 ]
