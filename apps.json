@@ -3,7 +3,7 @@
     "nome": "GOLDEN SEVEN",
     "desc": "O jogo oficial da TTI. Consegues acertar os 7?",
     "info": "V1.0 • 8 MB",
-    "apk": "GOLDEN SEVEN.apk",
+    "apk": "golden-seven.apk",
     "icone": "logo.jpg.png",
     "categoria": "jogos"
   },
@@ -19,7 +19,7 @@
     "nome": "DutyWise 2.0",
     "desc": "Feito em Moçambique, para quem importa. Calcula, planos e importa sem medo.",
     "info": "V2.0 • 14 MB",
-    "apk": "Dutywise2.0.apk",
+    "apk": "dutywise-2.apk",
     "icone": "logo.jpg.png",
     "categoria": "trabalho"
   }
