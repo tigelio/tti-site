@@ -3,6 +3,7 @@
     "nome": "TTI - Jogo Oficial",
     "desc": "O quiz ao contrário! Aqui o certo é errado.",
     "info": "V1.0 • 5,96 MB",
+    "versao": "1.0",
     "apk": "https://raw.githubusercontent.com/tigelio/tti-site/main/tti.apk",
     "icone": "https://raw.githubusercontent.com/tigelio/tti-site/main/logo.jpg.png",
     "categoria": "jogos"
@@ -11,6 +12,7 @@
     "nome": "GOLDEN SEVEN",
     "desc": "O jogo oficial da TTI. Consegues acertar os 7?",
     "info": "V1.0 • 6,64 MB",
+    "versao": "1.0",
     "apk": "https://raw.githubusercontent.com/tigelio/tti-site/main/GOLDEN%20SEVEN.apk",
     "icone": "https://raw.githubusercontent.com/tigelio/tti-site/main/logo.jpg.png",
     "categoria": "jogos"
@@ -19,7 +21,17 @@
     "nome": "DutyWise 2.0",
     "desc": "Feito em Moçambique, para quem importa. Calcula, planos e importa sem medo.",
     "info": "V2.0 • 13,6 MB",
+    "versao": "2.0",
     "apk": "https://raw.githubusercontent.com/tigelio/tti-site/main/Dutywise2.0.apk",
+    "icone": "https://raw.githubusercontent.com/tigelio/tti-site/main/logo.jpg.png",
+    "categoria": "trabalho"
+  },
+  {
+    "nome": "NEXUS STORE",
+    "desc": "A própria loja da TTI. Mantém a tua loja sempre atualizada.",
+    "info": "V1.0 • 8,10 MB",
+    "versao": "1.0",
+    "apk": "https://raw.githubusercontent.com/tigelio/tti-site/main/NEXUSSTORE.apk",
     "icone": "https://raw.githubusercontent.com/tigelio/tti-site/main/logo.jpg.png",
     "categoria": "trabalho"
   }
