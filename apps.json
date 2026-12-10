@@ -1,26 +1,26 @@
 [
   {
-    "nome": "GOLDEN SEVEN",
-    "desc": "O jogo oficial da TTI. Consegues acertar os 7?",
-    "info": "V1.0 • 8 MB",
-    "apk": "golden-seven.apk",
-    "icone": "logo.jpg.png",
+    "nome": "TTI - Jogo Oficial",
+    "desc": "O quiz ao contrário! Aqui o certo é errado.",
+    "info": "V1.0 • 5,96 MB",
+    "apk": "https://raw.githubusercontent.com/tigelio/tti-site/main/tti.apk",
+    "icone": "https://raw.githubusercontent.com/tigelio/tti-site/main/logo.jpg.png",
     "categoria": "jogos"
   },
   {
-    "nome": "TTI - Jogo Oficial",
-    "desc": "O quiz ao contrário! Aqui o certo é errado.",
-    "info": "V1.0 • 6 MB",
-    "apk": "tti.apk",
-    "icone": "logo.jpg.png",
+    "nome": "GOLDEN SEVEN",
+    "desc": "O jogo oficial da TTI. Consegues acertar os 7?",
+    "info": "V1.0 • 6,64 MB",
+    "apk": "https://raw.githubusercontent.com/tigelio/tti-site/main/GOLDEN%20SEVEN.apk",
+    "icone": "https://raw.githubusercontent.com/tigelio/tti-site/main/logo.jpg.png",
     "categoria": "jogos"
   },
   {
     "nome": "DutyWise 2.0",
     "desc": "Feito em Moçambique, para quem importa. Calcula, planos e importa sem medo.",
-    "info": "V2.0 • 14 MB",
-    "apk": "dutywise-2.apk",
-    "icone": "logo.jpg.png",
+    "info": "V2.0 • 13,6 MB",
+    "apk": "https://raw.githubusercontent.com/tigelio/tti-site/main/Dutywise2.0.apk",
+    "icone": "https://raw.githubusercontent.com/tigelio/tti-site/main/logo.jpg.png",
     "categoria": "trabalho"
   }
 ]
